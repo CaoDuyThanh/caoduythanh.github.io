@@ -9,3 +9,116 @@
 ';
 
 /* append your custom style below */
+
+.glightbox-container .goverlay {
+  background: rgb(0 0 0 / 65%);
+  backdrop-filter: blur(8px);
+}
+
+.cv-resume {
+  max-width: 52rem;
+  margin: 1.5rem auto 3rem;
+  line-height: 1.65;
+
+  .cv-kicker {
+    margin-bottom: 0.6rem;
+    color: #9b2433;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .cv-intro {
+    max-width: 44rem;
+    font-size: 1.08rem;
+  }
+
+  h2 {
+    margin-top: 2.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--main-border-color, #ddd);
+    font-size: 1.05rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    margin-top: 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .cv-date {
+    float: right;
+    margin-left: 1rem;
+    color: var(--text-muted-color);
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 575px) {
+  .cv-resume .cv-date {
+    display: block;
+    float: none;
+    margin-left: 0;
+  }
+}
+
+.projects-page {
+  margin: 1.5rem 0 3rem;
+
+  .projects-intro {
+    max-width: 38rem;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1.25rem;
+  }
+
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    border: 1px solid var(--main-border-color, #ddd);
+    border-radius: 0.75rem;
+  }
+
+  .project-icon {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: 0.65rem;
+    background: rgb(155 36 51 / 10%);
+    color: #b72e40;
+  }
+
+  .project-category {
+    margin: 1.25rem 0 0.4rem;
+    color: var(--text-muted-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .project-card h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+  }
+
+  .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+}
